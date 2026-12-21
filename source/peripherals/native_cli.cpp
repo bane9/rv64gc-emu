@@ -130,7 +130,7 @@ void GpuDevice::stdin_reader()
 {
     while (!thread_done)
     {
-        char c = fgetc(stdin);
+        int c = fgetc(stdin);
 
         if (c != EOF)
         {
